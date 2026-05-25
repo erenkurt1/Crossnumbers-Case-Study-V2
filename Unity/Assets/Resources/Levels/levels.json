@@ -1,0 +1,120 @@
+{
+  "levels": [
+    {
+      "levelId": "L1",
+      "displayName": "Level 1 - Basics",
+      "rows": 2,
+      "cols": 2,
+      "cells": [
+        { "id": "r0c0", "row": 0, "col": 0, "isLocked": true, "lockedValue": 1 },
+        { "id": "r0c1", "row": 0, "col": 1, "isLocked": false, "lockedValue": 0 },
+        { "id": "r1c0", "row": 1, "col": 0, "isLocked": false, "lockedValue": 0 },
+        { "id": "r1c1", "row": 1, "col": 1, "isLocked": false, "lockedValue": 0 }
+      ],
+      "equations": [
+        { "id": "A1", "orientation": "across", "clueText": "Top row", "expression": "{r0c0}+{r0c1}=4", "cellIds": ["r0c0", "r0c1"] },
+        { "id": "A2", "orientation": "across", "clueText": "Bottom row", "expression": "{r1c0}+{r1c1}=6", "cellIds": ["r1c0", "r1c1"] },
+        { "id": "D1", "orientation": "down", "clueText": "Left column", "expression": "{r0c0}+{r1c0}=3", "cellIds": ["r0c0", "r1c0"] },
+        { "id": "D2", "orientation": "down", "clueText": "Right column", "expression": "{r0c1}+{r1c1}=7", "cellIds": ["r0c1", "r1c1"] }
+      ]
+    },
+    {
+      "levelId": "L2",
+      "displayName": "Level 2 - Structured Sums",
+      "rows": 3,
+      "cols": 3,
+      "cells": [
+        { "id": "r0c0", "row": 0, "col": 0, "isLocked": true, "lockedValue": 2 },
+        { "id": "r0c1", "row": 0, "col": 1, "isLocked": false, "lockedValue": 0 },
+        { "id": "r0c2", "row": 0, "col": 2, "isLocked": false, "lockedValue": 0 },
+        { "id": "r1c0", "row": 1, "col": 0, "isLocked": false, "lockedValue": 0 },
+        { "id": "r1c1", "row": 1, "col": 1, "isLocked": true, "lockedValue": 1 },
+        { "id": "r1c2", "row": 1, "col": 2, "isLocked": false, "lockedValue": 0 },
+        { "id": "r2c0", "row": 2, "col": 0, "isLocked": false, "lockedValue": 0 },
+        { "id": "r2c1", "row": 2, "col": 1, "isLocked": false, "lockedValue": 0 },
+        { "id": "r2c2", "row": 2, "col": 2, "isLocked": false, "lockedValue": 0 }
+      ],
+      "equations": [
+        { "id": "A1", "orientation": "across", "clueText": "Row 1 sum", "expression": "{r0c0}+{r0c1}+{r0c2}=9", "cellIds": ["r0c0", "r0c1", "r0c2"] },
+        { "id": "A2", "orientation": "across", "clueText": "Row 2 sum", "expression": "{r1c0}+{r1c1}+{r1c2}=12", "cellIds": ["r1c0", "r1c1", "r1c2"] },
+        { "id": "A3", "orientation": "across", "clueText": "Row 3 sum", "expression": "{r2c0}+{r2c1}+{r2c2}=15", "cellIds": ["r2c0", "r2c1", "r2c2"] },
+        { "id": "D1", "orientation": "down", "clueText": "Col 1 sum", "expression": "{r0c0}+{r1c0}+{r2c0}=12", "cellIds": ["r0c0", "r1c0", "r2c0"] },
+        { "id": "D2", "orientation": "down", "clueText": "Col 2 sum", "expression": "{r0c1}+{r1c1}+{r2c1}=12", "cellIds": ["r0c1", "r1c1", "r2c1"] },
+        { "id": "D3", "orientation": "down", "clueText": "Col 3 sum", "expression": "{r0c2}+{r1c2}+{r2c2}=12", "cellIds": ["r0c2", "r1c2", "r2c2"] },
+        { "id": "X1", "orientation": "cross", "clueText": "Corner consistency", "expression": "{r2c2}-{r0c0}=0", "cellIds": ["r2c2", "r0c0"] }
+      ]
+    },
+    {
+      "levelId": "L3",
+      "displayName": "Level 3 - Mixed Operations",
+      "rows": 3,
+      "cols": 3,
+      "cells": [
+        { "id": "r0c0", "row": 0, "col": 0, "isLocked": true, "lockedValue": 1 },
+        { "id": "r0c1", "row": 0, "col": 1, "isLocked": false, "lockedValue": 0 },
+        { "id": "r0c2", "row": 0, "col": 2, "isLocked": false, "lockedValue": 0 },
+        { "id": "r1c0", "row": 1, "col": 0, "isLocked": false, "lockedValue": 0 },
+        { "id": "r1c1", "row": 1, "col": 1, "isLocked": false, "lockedValue": 0 },
+        { "id": "r1c2", "row": 1, "col": 2, "isLocked": false, "lockedValue": 0 },
+        { "id": "r2c0", "row": 2, "col": 0, "isLocked": false, "lockedValue": 0 },
+        { "id": "r2c1", "row": 2, "col": 1, "isLocked": false, "lockedValue": 0 },
+        { "id": "r2c2", "row": 2, "col": 2, "isLocked": false, "lockedValue": 0 }
+      ],
+      "equations": [
+        { "id": "A1", "orientation": "across", "clueText": "Top equation", "expression": "({r0c0}+{r0c1})*{r0c2}=9", "cellIds": ["r0c0", "r0c1", "r0c2"] },
+        { "id": "A2", "orientation": "across", "clueText": "Middle sum", "expression": "{r1c0}+{r1c1}+{r1c2}=15", "cellIds": ["r1c0", "r1c1", "r1c2"] },
+        { "id": "A3", "orientation": "across", "clueText": "Bottom difference", "expression": "{r2c0}+{r2c1}-{r2c2}=6", "cellIds": ["r2c0", "r2c1", "r2c2"] },
+        { "id": "D1", "orientation": "down", "clueText": "First column", "expression": "{r0c0}+{r1c0}+{r2c0}=12", "cellIds": ["r0c0", "r1c0", "r2c0"] },
+        { "id": "D2", "orientation": "down", "clueText": "Second column", "expression": "{r0c1}*{r1c1}-{r2c1}=2", "cellIds": ["r0c1", "r1c1", "r2c1"] },
+        { "id": "D3", "orientation": "down", "clueText": "Third column", "expression": "{r1c2}/{r0c2}+{r2c2}=11", "cellIds": ["r0c2", "r1c2", "r2c2"] }
+      ]
+    },
+    {
+      "levelId": "L4",
+      "displayName": "Level 4 - Dense Grid",
+      "rows": 2,
+      "cols": 3,
+      "cells": [
+        { "id": "r0c0", "row": 0, "col": 0, "isLocked": true, "lockedValue": 4 },
+        { "id": "r0c1", "row": 0, "col": 1, "isLocked": false, "lockedValue": 0 },
+        { "id": "r0c2", "row": 0, "col": 2, "isLocked": false, "lockedValue": 0 },
+        { "id": "r1c0", "row": 1, "col": 0, "isLocked": false, "lockedValue": 0 },
+        { "id": "r1c1", "row": 1, "col": 1, "isLocked": true, "lockedValue": 5 },
+        { "id": "r1c2", "row": 1, "col": 2, "isLocked": false, "lockedValue": 0 }
+      ],
+      "equations": [
+        { "id": "A1", "orientation": "across", "clueText": "Top row", "expression": "{r0c0}+{r0c1}+{r0c2}=12", "cellIds": ["r0c0", "r0c1", "r0c2"] },
+        { "id": "A2", "orientation": "across", "clueText": "Bottom row", "expression": "{r1c0}+{r1c1}+{r1c2}=15", "cellIds": ["r1c0", "r1c1", "r1c2"] },
+        { "id": "D1", "orientation": "down", "clueText": "Left column", "expression": "{r0c0}+{r1c0}=10", "cellIds": ["r0c0", "r1c0"] },
+        { "id": "D2", "orientation": "down", "clueText": "Middle column", "expression": "{r0c1}+{r1c1}=7", "cellIds": ["r0c1", "r1c1"] },
+        { "id": "D3", "orientation": "down", "clueText": "Right column", "expression": "{r0c2}+{r1c2}=10", "cellIds": ["r0c2", "r1c2"] }
+      ]
+    },
+    {
+      "levelId": "L5",
+      "displayName": "Level 5 - Expert",
+      "rows": 3,
+      "cols": 3,
+      "cells": [
+        { "id": "r0c0", "row": 0, "col": 0, "isLocked": true, "lockedValue": 8 },
+        { "id": "r0c1", "row": 0, "col": 1, "isLocked": false, "lockedValue": 0 },
+        { "id": "r0c2", "row": 0, "col": 2, "isLocked": false, "lockedValue": 0 },
+        { "id": "r1c0", "row": 1, "col": 0, "isLocked": false, "lockedValue": 0 },
+        { "id": "r1c1", "row": 1, "col": 1, "isLocked": true, "lockedValue": 9 },
+        { "id": "r1c2", "row": 1, "col": 2, "isLocked": false, "lockedValue": 0 },
+        { "id": "r2c0", "row": 2, "col": 0, "isLocked": false, "lockedValue": 0 },
+        { "id": "r2c1", "row": 2, "col": 1, "isLocked": false, "lockedValue": 0 },
+        { "id": "r2c2", "row": 2, "col": 2, "isLocked": false, "lockedValue": 0 }
+      ],
+      "equations": [
+        { "id": "A1", "orientation": "across", "clueText": "Top row", "expression": "{r0c0}+{r0c1}+{r0c2}=15", "cellIds": ["r0c0", "r0c1", "r0c2"] },
+        { "id": "A2", "orientation": "across", "clueText": "Middle row", "expression": "{r1c0}+{r1c1}+{r1c2}=15", "cellIds": ["r1c0", "r1c1", "r1c2"] },
+        { "id": "A3", "orientation": "across", "clueText": "Bottom row", "expression": "{r2c0}+{r2c1}+{r2c2}=15", "cellIds": ["r2c0", "r2c1", "r2c2"] },
+        { "id": "D1", "orientation": "down", "clueText": "Left column", "expression": "{r0c0}+{r1c0}+{r2c0}=16", "cellIds": ["r0c0", "r1c0", "r2c0"] },
+        { "id": "D2", "orientation": "down", "clueText": "Middle column", "expression": "{r0c1}+{r1c1}+{r2c1}=17", "cellIds": ["r0c1", "r1c1", "r2c1"] },
+        { "id": "D3", "orientation": "down", "clueText": "Right column", "expression": "{r0c2}+{r1c2}+{r2c2}=12", "cellIds": ["r0c2", "r1c2", "r2c2"] },
+        { "id": "X1", "orientation": "cross", "clueText": "Diagonal relation", "expression": "{r0c0}+{r1c1}-{r2c2}=12", "cellIds": ["r0c0", "r1c1", "r2c2"] }
+      ]
+    }
+  ]
+}
