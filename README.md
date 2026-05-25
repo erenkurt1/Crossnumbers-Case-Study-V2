@@ -8,7 +8,6 @@ Unity implementation of the Crossnumbers puzzle case study: procedural level gen
 |------|-------------|
 | `WebGL/` | Pre-built browser player (`index.html` + `Build/` + `TemplateData/`) |
 | `Unity/` | Unity 6 project source (open this folder in Unity Hub) |
-| `Docs/` | Design notes, architecture, procedural generation, QA checklist |
 | `submission_summary.md` | Full submission narrative |
 | `ErenKurt_Brief.pdf` | Original case study brief |
 
@@ -37,4 +36,4 @@ Gameplay code lives under `Assets/Scripts/V2/` (generation, grid, UI, level repo
 
 ## Documentation
 
-Start with `submission_summary.md`, then `Docs/01_reverse_engineering_report.md` and `Docs/07_procedural_generation_profiles.md`.
+See `submission_summary.md` for the full case study write-up.
